@@ -792,6 +792,20 @@
                 <width>4</width>
             </LineStyle>
         </Style>
+        <Style id="679">
+            <LineStyle id="680">
+                <color>7FF5A195</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+        </Style>
+        <Style id="683">
+            <LineStyle id="684">
+                <color>7FF5A195</color>
+                <colorMode>normal</colorMode>
+                <width>4</width>
+            </LineStyle>
+        </Style>
         <name>My Flight Log</name>
         <Folder id="2">
             <Style id="9">
@@ -3605,6 +3619,42 @@
             <styleUrl>#675</styleUrl>
             <LineString id="673">
                 <coordinates>-157.927,21.316,0.0 -73.779,40.640,0.0</coordinates>
+            </LineString>
+        </Placemark>
+        <Placemark id="678">
+            <name>EWR ‣ PHX [2026-12-18]</name>
+            <description>
+            &lt;img src=&quot;https://content.airhex.com/content/logos/airlines_UA_15_15_s.png&quot;&gt;
+            &lt;b&gt;UA676&lt;/b&gt; - 2026-12-18&lt;br&gt;
+            NEWARK to PHOENIX
+            &lt;hr&gt;
+            🛫 NEWARK LIBERTY INTERNATIONAL - 7:12PM&lt;br&gt;
+            🛬 PHOENIX SKY HARBOR INTERNATIONAL - 10:25PM&lt;br&gt;
+            ⏱️ 5H13M&lt;br&gt;
+            🌎 2127MI&lt;br&gt;
+            ✈️ N17359 (B38M)
+        </description>
+            <styleUrl>#679</styleUrl>
+            <LineString id="677">
+                <coordinates>-74.169,40.692,0.0 -112.008,33.434,0.0</coordinates>
+            </LineString>
+        </Placemark>
+        <Placemark id="682">
+            <name>PHX ‣ EWR [2026-12-30]</name>
+            <description>
+            &lt;img src=&quot;https://content.airhex.com/content/logos/airlines_UA_15_15_s.png&quot;&gt;
+            &lt;b&gt;UA1261&lt;/b&gt; - 2026-12-30&lt;br&gt;
+            PHOENIX to NEWARK
+            &lt;hr&gt;
+            🛫 PHOENIX SKY HARBOR INTERNATIONAL - 2:28PM&lt;br&gt;
+            🛬 NEWARK LIBERTY INTERNATIONAL - 9:12PM&lt;br&gt;
+            ⏱️ 4H44M&lt;br&gt;
+            🌎 2127MI&lt;br&gt;
+            ✈️ N61887 (B739)
+        </description>
+            <styleUrl>#683</styleUrl>
+            <LineString id="681">
+                <coordinates>-112.008,33.434,0.0 -74.169,40.692,0.0</coordinates>
             </LineString>
         </Placemark>
     </Document>
